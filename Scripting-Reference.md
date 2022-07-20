@@ -2,18 +2,18 @@ Welcome to the Aqualab scripting reference.
 
 ## Script Nodes and Text
 
-* [Script Node Configuration](Scripting/ScriptNode)
-* [Text Tags](Scripting/TextTags)
+* [Script Node Configuration](ScriptNode)
+* [Text Tags](TextTags)
 
 ## Game Modules
 
-* [Basics](Scripting/Basics)
-* [Progression](Scripting/Progression)
-* [AQOS](Scripting/AQOS)
-* [Environment](Scripting/Environment)
-* [Tools](Scripting/Tools)
-* [Overworld](Scripting/Overworld)
-* [Shop](Scripting/Shop)
-* [Experimentation](Scripting/Experimentation)
-* [Modeling](Scripting/Modeling)
-* [Argumentation](Scripting/Argumentation)
+* [Basics](Basics)
+* [Progression](Progression)
+* [AQOS](AQOS)
+* [Environment](Environment)
+* [Tools](Tools)
+* [Overworld](Overworld)
+* [Shop](Shop)
+* [Experimentation](Experimentation)
+* [Modeling](Modeling)
+* [Argumentation](Argumentation)
